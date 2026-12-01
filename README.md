@@ -1,6 +1,6 @@
 # Fortnite Builds Archive
 
-A basically complete archive of Windows Fortnite builds. If anything is missing dm on discord [@bekaa0668](https://discord.com/users/843016370677481502)
+A basically complete archive of Windows Fortnite builds. If anything is missing dm on discord [@rqzmv9](https://discord.com/users/1377352298950430720)
 
 ## Quick Navigation
 
